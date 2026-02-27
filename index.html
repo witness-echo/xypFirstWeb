@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的简洁网站</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">MyWeb</div>
+        <nav class="nav">
+          <a href="#hero">首页</a>
+          <a href="#about">关于我</a>
+          <a href="#projects">项目</a>
+          <a href="#contact">联系</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1>欢迎来到我的个人网站</h1>
+            <p>
+              这是一个用 HTML、CSS 和 JavaScript 构建的简洁示例页面。你可以在这里展示自己的信息、项目和联系方式。
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn primary">查看项目</a>
+              <a href="#contact" class="btn ghost">联系我</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h2>小提示</h2>
+            <p>修改本页面最简单的方式：</p>
+            <ol>
+              <li>用编辑器打开 <code>index.html</code></li>
+              <li>在 <code>&lt;section&gt;</code> 里改掉文字和链接</li>
+              <li>在 <code>styles.css</code> 中调整配色和字体</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2 class="section-title">关于我</h2>
+          <p class="section-intro">
+            在这里简单介绍你自己，比如职业、兴趣、擅长的技术栈等。你也可以将这一块改成你的公司或团队简介。
+          </p>
+          <div class="cards-grid">
+            <article class="card">
+              <h3>个人信息</h3>
+              <p>这里写一句话的自我介绍，告诉别人你是谁、在做什么。</p>
+            </article>
+            <article class="card">
+              <h3>技能特长</h3>
+              <p>例如：前端开发 / 后端开发 / 设计 / 产品 / 运营 等。</p>
+            </article>
+            <article class="card">
+              <h3>当前目标</h3>
+              <p>比如：寻找新机会、积累作品集、记录学习笔记等。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">项目展示</h2>
+          <p class="section-intro">
+            列出你想展示的项目，可以是网站、App、设计作品，或者任何你引以为豪的东西。
+          </p>
+          <div class="cards-grid">
+            <article class="card">
+              <h3>项目一标题</h3>
+              <p>简要描述这个项目是做什么的，用到了哪些技术或工具。</p>
+              <a href="#" class="card-link" target="_blank" rel="noreferrer">查看项目</a>
+            </article>
+            <article class="card">
+              <h3>项目二标题</h3>
+              <p>你可以放上 GitHub 仓库链接、在线 Demo、产品介绍等。</p>
+              <a href="#" class="card-link" target="_blank" rel="noreferrer">查看项目</a>
+            </article>
+            <article class="card">
+              <h3>项目三标题</h3>
+              <p>根据需要增减项目卡片，也可以改成“文章”“作品”等模块。</p>
+              <a href="#" class="card-link" target="_blank" rel="noreferrer">查看项目</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2 class="section-title">联系我</h2>
+          <p class="section-intro">
+            想要与我合作或交流，可以通过下面的方式联系我。表单只是前端示例，你可以按需接入真实后台。
+          </p>
+          <div class="contact-layout">
+            <form class="contact-form" id="contact-form">
+              <div class="form-field">
+                <label for="name">姓名</label>
+                <input id="name" name="name" type="text" placeholder="请输入你的姓名" required />
+              </div>
+              <div class="form-field">
+                <label for="email">邮箱</label>
+                <input id="email" name="email" type="email" placeholder="example@mail.com" required />
+              </div>
+              <div class="form-field">
+                <label for="message">留言</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="简单描述你想交流的内容"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn primary full-width">发送留言（前端示例）</button>
+              <p class="form-tip" id="form-tip"></p>
+            </form>
+            <div class="contact-info">
+              <h3>其他联系方式</h3>
+              <ul>
+                <li><strong>邮箱：</strong><a href="mailto:you@example.com">you@example.com</a></li>
+                <li><strong>GitHub：</strong><a href="https://github.com/" target="_blank" rel="noreferrer">你的 GitHub 链接</a></li>
+                <li><strong>博客：</strong><a href="#" target="_blank" rel="noreferrer">你的博客或主页</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> 我的个人网站 · 由 HTML &amp; CSS &amp; JS 构建</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

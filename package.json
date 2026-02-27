@@ -1,0 +1,10 @@
+{
+  "name": "my-simple-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "一个使用原生 HTML、CSS、JavaScript 搭建的简单静态网站示例。",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "devDependencies": {}
+}
